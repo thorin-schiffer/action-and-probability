@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1250" height="350" viewBox="0 0 1250 350" role="img" aria-labelledby="title desc">
-  <title id="title">Action and Probability</title>
+  <title id="title">Action &amp; Probability</title>
   <desc id="desc">Four junctions connected by pairs of paths, surrounded by fine curves.</desc>
   <defs>
     <linearGradient id="sky"><stop stop-color="#081629"/><stop offset="1" stop-color="#102c42"/></linearGradient>
@@ -31,7 +31,7 @@
   <path d="M68 65H117" stroke="#ffc679" stroke-width="3"/>
   <text x="135" y="71" font-family="DejaVu Sans, sans-serif" font-size="17" letter-spacing="4" fill="#84eee1">AXIOMATIC PHYSICS</text>
   <g font-family="DejaVu Serif, Georgia, serif" font-size="89" fill="#f3f5f3">
-    <text x="63" y="175">Action <tspan fill="#ffc679" font-style="italic">and</tspan></text>
+    <text x="63" y="175">Action <tspan fill="#ffc679" font-style="italic">&amp;</tspan></text>
     <text x="63" y="276">Probability</text>
   </g>
 </svg>
