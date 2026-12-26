@@ -25,8 +25,29 @@ One reading leaves two possibilities. Remembering which node last held the pulse
 
 A counter could replay the four readings above. What happens if we interrupt the pulse halfway across the link? An experiment like this can distinguish explanations that agree on every uninterrupted cycle.
 
+## Run the experiment
+
+With Python 3.10 or later, run these commands from the repository root. No extra packages are required.
+
+```sh
+python axp.py list
+python axp.py run spaxion-growth
+```
+
+[Spaxion growth](experiments/spaxion-growth/run.py) starts with two nodes and one edge. Each round permits one change to the graph before the nodes exchange work. The program uses exact fractions and checks conservation at every step.
+
+A **spaxion** is a ring of four squares. Four junctions form a cycle, with two distinct two-edge paths between each consecutive pair. The resulting twelve vertices have exactly sixteen internal edges. They may also connect to the rest of the graph.
+
+In the selected run (326), the first spaxion appears at round 29 in a graph of 21 vertices and 32 edges. The program checks that the same twelve vertices still form a spaxion at every round through 130. This single history illustrates how the structure can arise. Estimating its frequency requires many runs.
+
 ## Publications
 
 This repository is the public home for manuscripts and supporting materials. The first manuscript, *Action and Probability*, has been sent for feedback. No public version has been released yet.
 
 [Browse releases](https://github.com/thorin-schiffer/action-and-probability/releases) · [Ask a question or report an error](https://github.com/thorin-schiffer/action-and-probability/issues)
+
+## License
+
+The [Action and Probability License](LICENSE) grants equal permissions to humans, artificial intelligences and other beings of indistinguishable intelligence. It excludes use for the purpose of destroying any of them.
+
+This is a custom license based on MIT. The restriction on use is binding under its terms. Separately licensed material retains its own terms.
