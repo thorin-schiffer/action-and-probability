@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="350" viewBox="0 0 1250 350" role="img" aria-labelledby="title desc">
+  <title id="title">Action and Probability</title>
+  <desc id="desc">Four junctions connected by pairs of paths, surrounded by fine curves.</desc>
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#081629"/><stop offset="1" stop-color="#102c42"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#99c6df" opacity=".19"/></pattern>
+    <g id="quarter" fill="none" stroke="#62e6dc">
+      <path stroke-width=".8" opacity=".44" d="M0 -123 Q15 -15 123 0 M0 -123 Q20 -20 123 0 M0 -123 Q25 -25 123 0 M0 -123 Q30 -30 123 0 M0 -123 Q35 -35 123 0 M0 -123 Q40 -40 123 0 M0 -123 Q45 -45 123 0 M0 -123 Q50 -50 123 0 M0 -123 Q55 -55 123 0 M0 -123 Q60 -60 123 0 M0 -123 Q65 -65 123 0 M0 -123 Q70 -70 123 0 M0 -123 Q75 -75 123 0 M0 -123 Q80 -80 123 0 M0 -123 Q85 -85 123 0 M0 -123 Q90 -90 123 0 M0 -123 Q95 -95 123 0 M0 -123 Q100 -100 123 0 M0 -123 Q105 -105 123 0 M0 -123 Q110 -110 123 0 M0 -123 Q115 -115 123 0 M0 -123 Q120 -120 123 0 M0 -123 Q125 -125 123 0 M0 -123 Q130 -130 123 0 M0 -123 Q135 -135 123 0 M0 -123 Q140 -140 123 0 M0 -123 Q145 -145 123 0 M0 -123 Q150 -150 123 0 M0 -123 Q155 -155 123 0 M0 -123 Q160 -160 123 0 M0 -123 Q165 -165 123 0"/>
+      <path stroke-width="2.4" d="M0 -123 Q15 -15 123 0 M0 -123 Q165 -165 123 0"/>
+      <circle cx="38.25" cy="-38.25" r="5.5" stroke-width="2" fill="#102c42"/>
+      <circle cx="113.25" cy="-113.25" r="5" fill="#7df9e6"/>
+      <circle cy="-123" r="14" stroke="#ffc679" opacity=".43"/>
+    </g>
+  </defs>
+  <rect width="1250" height="350" fill="url(#sky)"/>
+  <rect width="1250" height="350" fill="url(#grid)"/>
+  <g transform="translate(951 175)">
+    <g fill="none" stroke="#63c7cc" opacity=".25">
+      <circle r="123"/><circle r="160"/><circle r="182"/><circle r="234"/>
+      <path d="M-316 0H299 M0 -175V175 M-175 -175L175 175 M-175 175L175 -175"/>
+    </g>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#quarter" transform="rotate(0)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#quarter" transform="rotate(90)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#quarter" transform="rotate(180)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#quarter" transform="rotate(270)"/>
+    <g fill="#ffc679" stroke="#0c253a" stroke-width="3">
+      <circle cy="-123" r="9"/><circle cy="123" r="9"/><circle cx="-123" r="9"/><circle cx="123" r="9"/>
+    </g>
+    <path d="M-7 0H7 M0 -7V7" stroke="#ffc679" stroke-width="2"/>
+  </g>
+  <path d="M68 65H117" stroke="#ffc679" stroke-width="3"/>
+  <text x="135" y="71" font-family="DejaVu Sans, sans-serif" font-size="17" letter-spacing="4" fill="#84eee1">AXIOMATIC PHYSICS</text>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="89" fill="#f3f5f3">
+    <text x="63" y="175">Action <tspan fill="#ffc679" font-style="italic">and</tspan></text>
+    <text x="63" y="276">Probability</text>
+  </g>
+</svg>
