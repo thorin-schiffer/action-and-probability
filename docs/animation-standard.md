@@ -28,6 +28,10 @@ Include the **algorithm actually used** in every passport. State the following e
 4. Which events advance logical time. Separate the vertex's information from the simulator's event order, the observer's timestamps and the playback frame rate. If the heartbeat is the only clock, a vertex cannot inspect elapsed time, read a global step or predict a deadline from a known period.
 5. Which delays, schedules, coordinates or initial patterns were supplied by the experiment. For a revised model, label earlier runs with the algorithm that produced them.
 
+Include an **instruction-set table** before the algorithm. Name every primitive, its operands, its local effects and its cost in processor cycles. Mark unused operations and identify implicit hardware actions. Write the executable sequence using those operations. Expand any shorthand, including division and joining, so the costs can be checked.
+
+If local processors are enabled, give their nominal frequency in cycles per source heartbeat period, their offset or jitter model, and the counter reset rule. Record the observed counts between fresh local acceptances. Specify whether oscillator phase, outstanding jobs and instruction positions survive synchronisation. A repeated word must follow the declared duplicate policy.
+
 A useful check is to renumber the observer's timestamps while keeping the same ordered local events and concurrent batches. A heartbeat-only decision must stay the same.
 
 ## Reading the animation
