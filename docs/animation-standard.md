@@ -8,6 +8,20 @@ Use this convention for Action & Probability graph animations. It applies to the
 - Preserve the positions of existing vertices as the graph grows. For a known cubic patch, use orthogonal axes and a common edge length. Identify any projection, distance distortion or prescribed geometry.
 - Draw the observed edges. Keep the surrounding graph visible at lower opacity when highlighting a subgraph. Compute graph measurements from adjacency and events independently of the layout.
 
+## Cubes and hypercubes
+
+- Identify cubes from graph adjacency or a verified construction history. A projection alone cannot establish a cube. Distinguish a complete subgraph isomorphic to Q₃ from a partial cell or a cell with extra contacts. Keep any extra contacts distinguishable.
+- Show a verified Q₃ as a regular three-dimensional cube with equal edges and right angles wherever compatible. If overlapping cells cannot share a rigid embedding, provide a regular local focus view and mark the distortion in the global view. Keep the surrounding network as a translucent layer.
+- Make Q₄ readable as two separated or nested Q₃ cells. Show the eight observed links between corresponding corners and allow those links to be isolated. For Q_d with d > 4, group vertices into 2^(d−3) cubic slices by the remaining bits. Label the slice coordinates and let the viewer select a slice or a matching direction.
+- Identify the dimension, axes and projection in the legend. Draw a connector only for a real edge. Keep guide marks distinct from contacts. Slices and projected lengths are display choices. Preserve birth colours on both vertices and edges when highlighting a structure.
+
+## Visual settings and camera
+
+- Provide a visible settings panel with independent vertex size, edge thickness, vertex opacity and edge opacity, plus layer controls for the surrounding network, cubic slices, inter-slice links and travelling signals where applicable. Include a reset to the visual defaults.
+- Support an interactive orbit view by pointer drag and touch, zoom in and out by wheel or pinch and separate + and − buttons, fit to graph and reset camera. Keep automatic orbit off by default. Allow it only by explicit user choice.
+- Keep the chosen framing and orbit target stable as new vertices appear. Never re-fit the graph on every frame. Reopening a slice or stepping backward must preserve the layout of shared vertices.
+- Visual settings, camera changes and filtering affect presentation only. They must leave the recorded events, graph measurements and simulated state intact.
+
 ## Heartbeat colours
 
 - Give every vertex and edge the colour of the **heartbeat that created it**. Read the word from the creation event. The source clock and the endpoints' colours can give different answers.
