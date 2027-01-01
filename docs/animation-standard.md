@@ -16,6 +16,20 @@ Use this convention for Action & Probability graph animations. It applies to the
 - Show a travelling word as a moving highlight in its own colour over the permanent edge. A state marker, such as a ring, can encode computation or waiting independently. Label return data separately from a forwarded heartbeat.
 - Label the word and the observation tick separately. If a word wraps, keep its colour and show the absolute event tick or generation in the observer where available. Mark any constructed setup layers explicitly.
 
+## Experiment passport
+
+Place the passport before the results. Give the operator and version, notation, initial state, parameter values, input protocol, observation interval and stop condition. Distinguish a replay, a prescribed test graph and a model prediction.
+
+Include the **algorithm actually used** in every passport. State the following explicitly.
+
+1. What a vertex can observe, what it stores, and which events can change its state.
+2. How messages are admitted or rejected, how concurrent requests are ordered, and how local resources are occupied and released.
+3. How work is assigned, how a split is triggered, how links change and when results are committed. Identify any rules disabled for the experiment.
+4. Which events advance logical time. Separate the vertex's information from the simulator's event order, the observer's timestamps and the playback frame rate. If the heartbeat is the only clock, a vertex cannot inspect elapsed time, read a global step or predict a deadline from a known period.
+5. Which delays, schedules, coordinates or initial patterns were supplied by the experiment. For a revised model, label earlier runs with the algorithm that produced them.
+
+A useful check is to renumber the observer's timestamps while keeping the same ordered local events and concurrent batches. A heartbeat-only decision must stay the same.
+
 ## Reading the animation
 
-Place the experiment passport and notation before the results. Identify the operator, parameters, initial conditions, timing convention and recorded interval. Distinguish a replay, a prescribed test graph and a model prediction. Provide play, pause, single-step controls, a time scrubber and a colour legend. A change in playback speed must leave the discrete event sequence intact.
+Provide play, pause, single-step controls, a time scrubber and a colour legend. A change in playback speed must leave the discrete event sequence intact.
